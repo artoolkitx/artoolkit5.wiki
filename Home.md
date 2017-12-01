@@ -6,3 +6,4 @@ The following topics are available:
 Reference documentation:
 * [ARToolKit C API reference](https://artoolkitx.github.io/artoolkit5/doc/apiref/masterTOC.html)
 * [ARToolKit C++ API reference](https://artoolkitx.github.io/artoolkit5/doc/apiref-ARWrapper/html/index.html)
+* [[ARToolKit v5 video module configuration reference]]
