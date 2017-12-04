@@ -7,36 +7,44 @@ External dependencies for building ARToolKit from source include all the depende
 ## Windows:
 Microsoft Visual Studio 2013 and Microsoft Visual Studio 2010 SP1 are supported.
 The free Microsoft Visual Studio Express Edition will also work.
+
 ## Mac OS X:
-Xcode tools v5.1.1 under Mac OS X 10.9 or later is required.
-Xcode 6 under Mac OS X 10.10 is recommended. These may be obtained free from Apple.
+Xcode tools v5.1.1 under Mac OS X 10.9 or later is required. Xcode 6 under Mac OS X 10.10 is recommended. These may be obtained free from Apple.
+
 ## Linux:
 GCC 4.4 is required. GCC 4.8 or later is recommended.
-OpenGL
+
+
+# OpenGL
 Windows: OpenGL is provided as part of your graphic card diver.
+
 Mac OS X: OpenGL is part of your OS X system.
+
 Linux: Install libgl1-mesa-dev in order to be able to build ARToolKit.
 
 ## libjpeg
 Windows/Mac OS X: libjpeg headers and libraries are supplied with ARToolKit.
+
 Linux: install package libjpeg-dev.
 
 # GLUT
 Required to build libARgsub and the utilities and examples. Note: libARgsub_lite provides equivalent functionality to libARgsub without requiring GLUT.
 
 Windows: GLUT 3.7.6 is included with ARToolKit.
+
 Mac OS X: included in OS.
+
 Linux: GLUT should be available in your distribution (e.g. packages freeglut3-dev and xorg-dev). Otherwise, GLUT is included in the MESA 3D libraries (e.g. libgl1-mesa-dev)
-OpenCV - Required to build calib_camera
-Generally OpenCV headers and libraries are provided with ARToolKit.
 
-On Linux the provided OpenCV libraries are build using Clang compiler. Using ./Configuration make to build you have the option to choose between Clang and GNU compiler for building ARToolKit.
-GNU: We recommend building ARToolKit with GNU gcc and g++ (answer fist question of the configuration script with **no**). GNU is recommended because the OpenSceneGraph libraries provided by the package manager of your distribution are also build with GNU. However this leads to the result that you need to install the OpenCV libraries manually sudo apt-get install libopencv-dev.
+# Linux build chain
 
-Clang: If you prefer building with Clang, then the OpenCV headers and libraries are provided with ARToolKit and you need to install libc++-dev. Be aware that libARosg and some examples are excluded from this build because per default OpenSceneGraph comes compiled with GNU. If you would like to use them you need to compile OpenSceneGraph with Clang and then build libARosg and the examples manually.
-Video capture libraries
+GNU: We recommend building ARToolKit with GNU gcc and g++ (answer first question of the configuration script with **no**). GNU is recommended because the OpenSceneGraph libraries provided by the package manager of your distribution also build with GNU.
 
-Windows: By default, on Windows ARToolKit's video library (libARvideo) uses Microsoft's DirectShow libraries. Unfortunately, this requires installation of the DirectX SDK and either the Windows SDK or the DirectShow package from the Microsoft Platform SDK to compile libARvideo. Please see the separate page Building libARvideo. Alternative video sources on Windows include:
+Clang: If you prefer building with Clang, you need to `install libc++-dev`. Be aware that libARosg and some examples are excluded from this build because per default OpenSceneGraph comes compiled with GNU. If you would like to use them you need to compile OpenSceneGraph with Clang and then build libARosg and the examples manually.
+
+# Video capture libraries
+
+Windows: By default, on Windows ARToolKit's video library (libARvideo) uses Microsoft's DirectShow libraries. Unfortunately, this requires an installation of the DirectX SDK and either the Windows SDK or the DirectShow package from the Microsoft Platform SDK to compile libARvideo. Please see the separate page Building libARvideo. Alternative video sources on Windows include:
 QuickTime, either using the VideoDigitizer or movie files or streams. Please see the separate page Building libARvideo.
 Thomas Pintaric's DSVideoLib, which was the default video source for ARToolKit v2.x, is now LGPL licensed and may be used in proprietary software.
 Point Grey's flycapture SDK (only for use with Point Grey Cameras).
@@ -50,7 +58,7 @@ libdc1394-22-dev (for lib1394 version 2.x) or libdc1394-13-dev (for lib1394 vers
 libgstreamer1.0-dev
 
 # OpenSceneGraph (OSG)
-In general you can find information about OpenSceneGraph (OSG) and what it does on their website. ARToolKit uses some of the features provided by OpenSceneGraph (OSG) usage. All these features are available using the ARosg.lib. In general you need to install OSG on Mac and Windows when you like to build the complete ARToolKit project. On Linux you can choose in the ./Configure step if you would like to use OSG. ARToolKit requires version 2.6 or later, version 2.8.2 is recommended.
+In general, you can find information about OpenSceneGraph (OSG) and what it does on their website. ARToolKit uses some of the features provided by OpenSceneGraph (OSG) usage. All these features are available using the ARosg.lib. In general, you need to install OSG on Mac and Windows when you like to build the complete ARToolKit project. On Linux, you can choose in the ./Configure step if you would like to use OSG. ARToolKit requires version 2.6 or later, version 2.8.2 is recommended.
 
 Windows: ARToolKit supplies binaries of OSG 3.0.1
 
