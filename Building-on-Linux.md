@@ -33,3 +33,16 @@ During the configure process, you will be asked to select video libraries to bui
 
 ## Verify installation
 Launch simpleLite from a terminal window from inside the bin directory do `./simpleLite`
+
+## Dependency shortcut 
+```
+sudo apt-get install build-essential
+sudo apt-get install libjpeg-dev
+sudo apt-get install libgstreamer1.0-dev
+sudo apt-get install libv4l-dev
+sudo apt-get install libdc1394-22-dev
+sudo apt-get install libgl1-mesa-dev
+sudo apt-get install freeglut3-dev
+sudo apt-get install libopenscenegraph-dev
+sudo apt-get install libopencv-dev
+```
