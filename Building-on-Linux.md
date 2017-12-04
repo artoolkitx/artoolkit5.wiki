@@ -22,3 +22,14 @@ Install package `libopenscenegraph-dev`
 **GNU**: We recommend building ARToolKit with GNU gcc and g++ (answer first question of the configuration script with **no**). GNU is recommended because the OpenSceneGraph libraries provided by the package manager of your distribution also build with GNU.
 
 **Clang**: If you prefer building with Clang, you need to `install libc++-dev`. Be aware that libARosg and some examples are excluded from this build because per default OpenSceneGraph comes compiled with GNU. If you would like to use them you need to compile OpenSceneGraph with Clang and then build libARosg and the examples manually.
+
+## Building
+Building proceeds with the usual steps:
+
+* `./Configure`
+* `make`
+
+During the configure process, you will be asked to select video libraries to build against.
+
+## Verify installation
+Launch simpleLite from a terminal window from inside the bin directory do `./simpleLite`
