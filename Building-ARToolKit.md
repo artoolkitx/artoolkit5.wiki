@@ -1,6 +1,7 @@
 If you have been supplied with pre-built ARToolKit binaries, you will not need to build ARToolKit from source. The instructions below apply only to users who wish to modify the internals of ARToolKit. Source code and project files are supplied for all of ARToolKit. This allows you to not only see how the toolkit works, but also to modify its operation should you so wish.
 
 [Building on Linux](https://github.com/artoolkitx/artoolkit5/wiki/Building-on-Linux)
+
 [Building on Windows](https://github.com/artoolkitx/artoolkit5/wiki/Building-on-Windows)
 
 # Required Software / Source Packages
