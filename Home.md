@@ -2,6 +2,9 @@ The following topics are available:
 
 * [[Introduction to ARToolKit v5]]
 * [[ARToolKit v5 features]]
+* [[Building ARToolKit]]
+  * [[Building on Linux]]
+  * [[Building on Windows]]
 
 Reference documentation:
 * [ARToolKit C API reference](https://artoolkitx.github.io/artoolkit5/doc/apiref/masterTOC.html)
