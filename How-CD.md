@@ -6,3 +6,11 @@ To provide you with the best possible user experience we build all pull requests
 Each build from master results in a new, downloadable intermediate build of the ARToolKit5 SDK. Meaning changes to the source are instantly available to the community.
 
 ### A quick overview
+![Continuous delivery overview](http://www.artoolkitx.org/img/wiki/cd_overview.png)
+
+You can see each push results in a build per platform. Each pull request tries and merge the feature-branch with the master-branch and builds that as well. 
+
+A push to master (and a merge to master) results in the 'build-and-release' workflow being called, which includes an upload of the build SDK to AWS.
+
+**Note: **
+A push to a branch with an open pull request results in 10 builds. (Five builds of the feature-branch and 5 builds of the merge)! So please only open pull requests when you already have pushed all your changes to the feature-branch and you are sure that everything works.
