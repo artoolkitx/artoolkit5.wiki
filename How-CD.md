@@ -14,3 +14,6 @@ A push to master (and a merge to master) results in the 'build-and-release' work
 
 **Note: **
 A push to a branch with an open pull request results in 10 builds. (Five builds of the feature-branch and 5 builds of the merge)! So please only open pull requests when you already have pushed all your changes to the feature-branch and you are sure that everything works.
+
+## Delivery of the SDK
+We are delivering the SDK through the [artoolkitX website](http://www.artoolkitx.org/docs/downloads/). The website automatically reads the information about the latest builds from the AWS bucket and displays the links accordingly.
