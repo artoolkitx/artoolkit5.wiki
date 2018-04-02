@@ -2,7 +2,7 @@
 
 This article aims to help you extract the ARApp2 functions which you can later use to start a whole new project with or adopt those functions to your existing project.
 
-First off, create a single view project on Xcode and download example codes from the [ARToolKit iOS package](https://s3-us-west-2.amazonaws.com/artk-dist/download/ARToolKit5-bin-5.4.0-OSX.tar.gz). Next import all required frameworks into your new project by looking at what the example code has imported.
+First off, create a single view project on Xcode and download example codes from the [ARToolKit iOS package](https://s3-us-west-2.amazonaws.com/artk-dist/download/ARToolKit5-bin-5.4.0-iOS.tar.gz). Next import all required frameworks into your new project by looking at what the example code has imported.
 
 ![XCodeImport](XCodeImport.png)
 
