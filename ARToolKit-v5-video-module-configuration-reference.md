@@ -52,7 +52,7 @@ Notes on the tables below:
 -   Items separated by a vertical bar ("|") are mutually-exclusive options. Use only one.
 -   Items in italic typeface are placeholders, which you should replace. E.g. N indicates an integer number should be inserted.
 
-### AR_VIDEO_MODULE_DUMMY
+### AR\_VIDEO\_MODULE\_DUMMY
 
 | video config string | usage notes                                                                                                                   | Default value                   | Avail.: (1) | Unavail.: (2) |
 |---------------------|-------------------------------------------------------------------------------------------------------------------------------|---------------------------------|-------------|---------------|
@@ -62,7 +62,7 @@ Notes on the tables below:
 | -bufferpow2         | Requests that images are returned in a buffer which has power-of-two dimensions.                                              | Buffers are same size as image. | 4.4.3       |               |
 | -format=X           | Return images with pixels in format X, where X is one of the following format tokens: BGRA, RGBA, RGBA_5551, RGBA_4444, y420 | BGRA                            |             |               |
 
-### AR_VIDEO_MODULE_IMAGE
+### AR\_VIDEO\_MODULE\_IMAGE
 
 | video config string           | usage notes                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Default value                                                                       | Avail.: (1) | Unavail.: (2) |
 |-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|-------------|---------------|
@@ -75,7 +75,7 @@ Notes on the tables below:
 | -image=pathname               |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |                                                                                     |             |               |
 | -image="pathname with spaces" | Specifies image to be read from file. Pathname is relative to the current working directory, or an absolute pathname in the system-native format. May be used an arbitrary number of times in a single config. string.                                                                                                                                                                                                                                                                                                                                                        |                                                                                     | 4.6.2       |               |
 
-### AR_VIDEO_MODULE_V4L2
+### AR\_VIDEO\_MODULE\_V4L2
 
 | video config string    | usage notes                               | Default value | Avail.: (1) | Unavail.: (2) |
 |------------------------|-------------------------------------------|---------------|-------------|---------------|
@@ -92,29 +92,29 @@ Notes on the tables below:
 | -mode=[PAL/NTSC/SECAM] | specifies TV signal mode.                 | NTSC          | 4.0.0       |               |
 | -format=[BGR/BGRA]     | specifies pixel format.                   | BGR           | 4.0.0       |               |
 
-### AR_VIDEO_MODULE_1394
+### AR\_VIDEO\_MODULE\_1394
 
 Extra help on building this video capture module can be found on the page [Building libARvideo][libarvideo].
 
 | video config string                                                                                                                                                                                                                                                                                | usage notes                                                                                           | Default value                                  | Avail.: (1) | Unavail.: (2) |
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|------------------------------------------------|-------------|---------------|
-| -module=Linux1394Cam                                                                                                                                                                                                                                                                               | Select this device for use.                                                                           |                                                | 4.0.0       |               |
+| -module=1394                                                                                                                                                                                                                                                                               | Select this device for use.                                                                           |                                                | 4.0.0       |               |
 | -port=N                                                                                                                                                                                                                                                                                            | specifies a FireWire adaptor port (-1: Any).                                                          | 0                                              | 4.0.0       |               |
 | -euid=N                                                                                                                                                                                                                                                                                            | specifies EUID of a FireWire camera (-1: Any).                                                        | 0                                              | 4.0.0       |               |
 | -mode=[320x240\_YUV422 / 640x480\_YUV422 / 640x480\_RGB / 640x480\_YUV411 / 640x480\_YUV411_HALF / 640x480\_MONO / 640x480\_MONO\_COLOR / 640x480\_MONO\_COLOR2 / 640x480\_MONO\_COLOR3 / 640x480\_MONO\_COLOR\_HALF / 640x480\_MONO\_COLOR\_HALF2 / 640x480\_MONO\_COLOR\_HALF3 / 1024x768\_MONO / 1024x768\_MONO\_COLOR] | specifies input image format.                                                                         | Depends on camera selected during execution of | 4.0.0       |               |
 | -rate=N                                                                                                                                                                                                                                                                                            | specifies desired framerate of a FireWire camera. (1.875, 3.75, 7.5, 15, 30, 60)                      | 30                                             | 4.0.0       |               |
 | -reset                                                                                                                                                                                                                                                                                             | resets camera to factory default settings. This is required for DFK21AF04 when it has been connected. |                                                | 4.0.0       |               |
 
-### AR_VIDEO_MODULE_GSTREAMER
+### AR\_VIDEO\_MODULE\_GSTREAMER
 
 | video config string          | usage notes                                                                                                     | Default value | Avail.: (1) | Unavail.: (2) |
 |------------------------------|-----------------------------------------------------------------------------------------------------------------|---------------|-------------|---------------|
 | -module=GStreamer            | Select this device for use.                                                                                     |               | 4.3.2       |               |
 | *remainder of config string* | Specifies a configuration string following the gst-launch syntax. See more at [GStreamer Configuration](config_video_capture_gstreamer). |               | 4.3.2       |               |
 
-### AR_VIDEO_MODULE_AVFOUNDATION
+### AR\_VIDEO\_MODULE\_AVFOUNDATION
 The AVFoundation video plugin is available on Apple macOS and iOS devices including Mac, iPhone, iPad, and iPod Touch devices.
-As of ARToolKit for iOS version 4.5.5 (release 4) the iOS video plugin can operate in either two modes; either acquiring live video from a camera on the device, or playing a pre-recorded video file stored in the app's bundle resource directory.
+It can operate in either two modes; either acquiring live video from a camera on the device, or playing a pre-recorded video file stored in the app's bundle resource directory.
 
 #### Video Input from Camera
 
@@ -148,7 +148,7 @@ As of ARToolKit for iOS version 4.5.5 (release 4) the iOS video plugin can opera
 | -[no]flipv                               | Flip movie frame vertically.                                                                                                                                                                                                                                                                                                                                                     | -noflipv               | 4.5.5 (release 4.0) |               |
 | -pixelformat=*cccc*                      | Ignored unless -offscreen is also passed, requests return of movie frames with pixels in format cccc, where cccc is either a numeric pixel format number or a valid 4-character-code for a pixel format. The following values are supported: 32, BGRA, RGBA, ABGR, 24, 24BG, 2vuy, yuvs. (See http://developer.apple.com/quicktime/icefloe/dispatch020.html)                     | BGRA                   | 4.5.5 (release 4.0) |               |
 
-### AR_VIDEO_MODULE_WINDOWS_MEDIA_FOUNDATION
+### AR\_VIDEO\_MODULE\_WINDOWS\_MEDIA\_FOUNDATION
 
 | video config string | usage notes | Default value | Avail.: (1) | Unavail.: (2) |
 |---------------------|-------------|---------------|-------------|---------------|
@@ -165,7 +165,7 @@ As of ARToolKit for iOS version 4.5.5 (release 4) the iOS video plugin can opera
 | -noShowFormats | Override a previous -showFormats option | -noShowFormats | 5.1.5 |  |
 
 
-### AR_VIDEO_MODULE_WINDOWS_MEDIA_CAPTURE
+### AR\_VIDEO\_MODULE\_WINDOWS\_MEDIA\_CAPTURE
 
 | video config string | usage notes                                                                                                                                                                                                                                                                                                                                                    | Default value         | Avail.: (1) | Unavail.: (2) |
 |---------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|-------------|---------------|
